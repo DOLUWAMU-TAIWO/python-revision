@@ -1,0 +1,10 @@
+[2025-11-18 00:01:12] ERROR    Database connection failed (timeout)
+[2025-11-18 00:01:13] WARNING  Retrying connection...
+[2025-11-18 00:01:14] ERROR    Authentication token invalid
+[2025-11-18 00:01:15] INFO     Service restarted successfully
+[2025-11-18 00:02:01] ERROR    Disk space low on /var
+[2025-11-18 00:03:22] ERROR    User session crashed (null pointer)
+[2025-11-18 00:03:25] WARNING  Delayed response from API gateway
+[2025-11-18 00:04:10] ERROR    PaymentService unreachable (HTTP 503)
+[2025-11-18 00:05:44] INFO     Scheduled cleanup executed
+[2025-11-18 00:06:02] ERROR    File write permission denied on /etc/app/

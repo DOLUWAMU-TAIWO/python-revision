@@ -1,0 +1,122 @@
+import datetime as dt
+import math
+import json
+print(math.sqrt(16))
+
+
+
+
+'''
+# List
+prices = [100, 200, 300]
+print(prices[1])  # 200
+
+# Dict
+product = {"name": "Laptop", "price": 1200}
+print(product["price"])  # 1200
+
+# Set
+unique_cities = {"Lagos", "Abuja", "Lagos"}
+print(unique_cities)  # {'Abuja', 'Lagos'}
+
+# Tuple
+coords = (6.45, 3.39)
+print(coords[0])  # 6.45
+
+## Test (your turn):
+##	•	Make a list of 3 numbers, print the last one.
+##	•	Create a dict with a product and price, print the price.
+##	•	Make a set with duplicates and see the result.
+##	•	Create a tuple of 2 colors, print the second.
+
+print("result is", prices[1])
+
+numbers = [1 ,2 ,3]
+
+print("last number is ", numbers[2])
+
+inventory= {"product" : "Orange", "Price":5000}
+print(inventory["Price"])
+
+set1={"Lagos","Lagos","America"}
+print (set1)
+
+colors=("black","orange")
+print(colors[1])
+
+
+
+
+dict1= {"city": "Lagos", "population" : 10000}
+print(dict1)
+
+dict1["country"]="Nigeria"
+dict1["population"]= 200000
+del dict1["city"]
+
+print(dict1)
+
+nums1 = [5, 10, 15]
+doublednums = [n*2 for n in nums1]
+print(doublednums)
+
+cities = ["Lagos", "Abuja", "Kano"]
+cities1 = {c: len(c) for c in cities}
+print(cities1)
+'''
+
+
+numbers = [150, 250, 350]
+print(numbers[2])
+
+inventory= {"product":"PS5","price":50000}
+print(inventory["product"])
+
+
+numbers1 = [5, 10, 15]
+new_numbs = [n * 2 for n in numbers1]
+print(new_numbs)
+
+cities = ["Lagos", "Abuja", "Kano"]
+new_dict= {c : len(c) for c in cities}
+print(new_dict)
+
+def add_tax(price,tax_rate):
+    total_price= price * 1.1
+    return total_price
+
+print(add_tax(100,10))
+
+discount = lambda p: p * 0.9
+print(discount(200))
+
+def square(number):
+    return number * number
+
+triple = lambda t: t * t * t
+
+print(square(2))
+
+print(triple(3))
+
+
+
+
+
+######read from a file
+
+with open ("dolu.txt","w") as f:
+    f.write("100\n200")
+
+with open("dolu.txt", "r") as f:
+    data= f.readlines()
+    print(data)
+
+city1= {"city":"Lagos", "pop": 2000}
+with open("city.json", "w") as f:
+    json.dump(city1, f)
+
+with open("city.json", "r") as f:
+    loaded = json.load(f)
+print(loaded)
+

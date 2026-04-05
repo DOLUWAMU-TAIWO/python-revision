@@ -1,0 +1,43 @@
+import pandas as pd
+
+#df = pd.read_csv("Zen-price-data.csv")
+#df["Agent Phone Number"] = df["Agent Phone Number"].astype(str)
+#print(df.head())
+
+url = "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv"
+df = pd.read_csv(url)
+print(df.head())
+# Select one column (Series)
+print(df["species"].head())
+
+# Select multiple columns (DataFrame)
+print(df[["sepal_length", "species"]].head())
+
+print(df.loc[0:10, "petal_length"])
+
+print(df[(df["petal_width"] > 1.5)  & (df["species"]=="virginica")])
+
+
+df = pd.DataFrame({
+    "Product": ["Apple", "Banana", "Apple", "Banana", "Orange"],
+    "Price": [100, 50, 120, 55, 80],
+    "Quantity": [10, 20, 15, 25, 30]
+})
+
+# Group by Product and calculate average Price
+avg_price = df.groupby("Product")["Price"].mean()
+print(avg_price)
+
+df1 = pd.DataFrame({
+    "Product": ["Apple", "Banana", "Orange"],
+    "Price": [120, 50, 80]
+})
+
+df2 = pd.DataFrame({
+    "Product": ["Apple", "Banana", "Orange"],
+    "Quantity": [15, 25, 30]
+})
+
+# Inner join on Product
+merged = pd.merge(df1, df2, on="Product")
+print(merged)
